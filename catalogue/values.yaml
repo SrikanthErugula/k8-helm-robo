@@ -1,0 +1,5 @@
+deployment:
+  imageRepo: dockerfilelinux/catalogue
+  imageVersion: v1
+service:
+  servicePort: 8080 # default value
